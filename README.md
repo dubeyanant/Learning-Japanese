@@ -76,6 +76,7 @@ Read introduction to all of them. Choose any one of them. They are all self-suff
 - [Kana Dash](https://kanadash.com/) - A Hiragana/Katakana reading drill that moves on as soon as you type the right romaji, from single kana up to words and short sentences
 - [Hiragana Reading Practice](https://crunchynihongo.com/hiragana-reading-practice/)
 - [Reading Practice All Levels](https://yomujp.com/)
+- [JLPT Read](https://jlptread.com/) - Graded Japanese reading stories (JLPT N5–N1) with optional furigana, audio, tap-to-lookup dictionary, translations, and free kana/kanji stroke and worksheet tools (free daily reading, optional Pro)
 - [N3 Resources](https://sites.google.com/view/n3resources/home)
 - [N5 Dokkai](https://japanesetest4you.com/category/jlpt-n5/jlpt-n5-reading-tests/)
 - [Japanese Guide: Syllabus, Study list, Flashcards, eBooks](https://jlptsensei.com/how-to-pass-jlpt-n5-study-guide/)
