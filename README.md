@@ -84,6 +84,7 @@ Read introduction to all of them. Choose any one of them. They are all self-suff
 - [Kuzushiji database](http://codh.rois.ac.jp/char-shape/search/) - A website to search a character in Japanese and it will return with different images of the same character in different cursive writings
 - [Kakijun.jp](https://kakijun.jp/) - Same as above but with characters in different fonts
 - [Tadoku Read](https://tadoku.org/japanese/en/) - Reading material based on different levels
+- [Japanese Tea Label Decoder & Daily Quiz](https://www.prefecturestea.com/japanese-tea-label-decoder) - Searchable 85-term kanji decoder for real Japanese tea tins and bottles (prefectures, cultivars, harvest flushes, Reiwa dates) with a [daily 5-tin kanji reading quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
 - [Multiple Resources](https://www.reddit.com/r/LearnJapanese/comments/gjwkqf/beginner_starter_pack_top_anime_games_manga/?utm_source=share&utm_medium=web2x&context=3)
 
 ### Reads on Japanese
